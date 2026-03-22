@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Focus & Glow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>✨ Focus & Glow</h1>
+    <p id="dateDisplay"></p>
+  </div>
+
+  <!-- TIMER -->
+  <div class="card timer-card">
+    <h2>Pomodoro</h2>
+    <div id="timer">25:00</div>
+
+    <div class="controls">
+      <button onclick="startTimer()">Start</button>
+      <button onclick="pauseTimer()">Pause</button>
+      <button onclick="resetTimer()">Reset</button>
+    </div>
+  </div>
+
+  <!-- HABITS -->
+  <div class="card">
+    <h2>Habits</h2>
+
+    <div class="input-section">
+      <input type="text" id="newHabit" placeholder="Add a habit...">
+      <button onclick="addHabit()">+</button>
+    </div>
+
+    <ul id="habitList"></ul>
+
+    <p id="streak">🔥 Streak: 0</p>
+  </div>
+
+  <!-- MUSIC -->
+  <div class="card">
+    <h2>Focus Music</h2>
+
+    <button onclick="toggleMusic()">▶️ Play / ⏸ Pause</button>
+
+    <p class="label">Progress</p>
+    <input type="range" id="progress" value="0" min="0" max="100">
+
+    <p class="label">Volume</p>
+    <input type="range" min="0" max="1" step="0.1"
+      onchange="setVolume(this.value)">
+
+    <audio id="bgMusic" preload="auto">
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

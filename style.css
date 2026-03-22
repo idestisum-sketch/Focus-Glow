@@ -1,0 +1,169 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* APP LOAD ANIMATION */
+.app {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 26px;
+}
+
+#dateDisplay {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(15px);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* TIMER */
+.timer-card {
+  text-align: center;
+}
+
+#timer {
+  font-size: 42px;
+  margin: 10px 0;
+  font-weight: bold;
+
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* BUTTONS */
+button {
+  border: none;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+/* INPUT */
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background: #f1f1f1;
+}
+
+/* HABITS */
+li {
+  list-style: none;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.5);
+  display: flex;
+  align-items: center;
+  transition: 0.2s;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+  accent-color: #c7a17a;
+}
+
+/* COMPLETED ANIMATION */
+input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+/* MUSIC */
+#progress {
+  width: 100%;
+  margin-top: 5px;
+  accent-color: #c7a17a;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 5px;
+}
+
+/* LABEL */
+.label {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 10px;
+  text-align: left;
+}
+
+/* STREAK */
+#streak {
+  margin-top: 10px;
+  font-weight: bold;
+}
